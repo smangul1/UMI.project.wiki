@@ -1,0 +1,1 @@
+Garett please explain here different format on how UMI is stored
