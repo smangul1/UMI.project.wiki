@@ -1,4 +1,4 @@
 The artificial example reads.simulated.bam is composed of 10 sample reads intending to show common distinctions among mapped reads containing UMIs. This example consists of a reference genome fasta file and 10 corresponding reads in a fastq that demonstrate the possible cases of reads that may or may not be collapsed based on mapping position and UMI.
 
 The reads in this example differ based on starting position, ending position and UMI. By offsetting the start and end positions of the reads in several variations. This example shows whether or not a tool considers start and end position when removing duplicate reads with UMIs.
-[[Diagram1.pdf]]
+[[UMI.project/Diagram1.pdf]]
