@@ -1,4 +1,6 @@
-Storing UMIs in a BAM file:
+Where to store the UMI:
+
+***
 UMI-Reducer’s ability to process reads depends on how the UMI is stored because it needs to be stored in a readable format. Here are two formats that are used by UMI-Reducer and UMI-tools respectively.
 
 UMI-Reducer:
